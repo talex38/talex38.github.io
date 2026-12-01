@@ -3,213 +3,66 @@
 
 <head>
     <meta charset="utf-8">
-    <title>Travis Alexander | Home</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travis Alexander | Portfolio</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <!-- Fonts are imported here -->
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400;700&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
     <link rel="icon" type="image/x-icon" href="itis3135/images/favicon.ico">
     <link rel="icon" type="image/png" sizes="32x32" href="itis3135/images/icon.png">
-    <style>
-        :root {
-            --bg-color: #2b1b3d;
-            --container-bg: #f5f2eb;
-            --text-color: #1a1625;
-            --header-bg: #1e132b;
-            --light-text: #e8e4df;
-            --accent-color: #1a5b82;
-            --hover-color: #d194f6;
-        }
-
-        body {
-            /* Applied Roboto to the body */
-            font-family: 'Roboto', sans-serif;
-            background-color: var(--bg-color);
-            color: var(--text-color);
-            line-height: 1.6;
-            margin: 0;
-            padding: 0;
-        }
-
-        h1 {
-            /* Applied Montserrat to headings */
-            font-family: 'Montserrat', sans-serif;
-            margin-top: 0;
-            margin-bottom: 0.25rem;
-            font-size: 2.5rem;
-        }
-
-        h2 {
-            /* Applied Montserrat to headings */
-            font-family: 'Montserrat', sans-serif;
-            margin-top: 0;
-            margin-bottom: 1.5rem;
-            color: var(--accent-color);
-            text-align: center;
-        }
-
-        h3 {
-            /* Applied Montserrat to headings */
-            font-family: 'Montserrat', sans-serif;
-            margin-top: 0;
-            margin-bottom: 0.25rem;
-            color: var(--accent-color);
-            text-align: center;
-            font-size: 1.5rem;
-        }
-
-        p,
-        ul {
-            margin-top: 0;
-            margin-bottom: 1.5rem;
-            text-align: left;
-        }
-
-        header {
-            background-color: var(--container-bg);
-            color: var(--text-color);
-            padding: 15px 0;
-            text-align: center;
-        }
-
-        nav {
-            background-color: var(--header-bg);
-            padding: 15px;
-            text-align: center;
-        }
-
-        nav a {
-            color: var(--light-text);
-            text-decoration: none;
-            margin: 0 15px;
-            font-weight: bold;
-        }
-
-        nav a:hover {
-            text-decoration: underline;
-            color: var(--hover-color);
-        }
-
-        main {
-            max-width: 800px;
-            margin: 2rem auto;
-            padding: 0 20px;
-        }
-
-        main section {
-            background: var(--container-bg);
-            padding: 20px 20px 5px 20px;
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
-            border-radius: 8px;
-            margin-bottom: 2rem;
-        }
-
-        main section:last-child {
-            margin-bottom: 0;
-        }
-
-        .column {
-            display: flex;
-            gap: 20px;
-            margin-bottom: 2rem;
-        }
-
-        .column section {
-            flex: 1;
-            margin-bottom: 0;
-        }
-
-        @media (max-width: 600px) {
-            .column {
-                flex-direction: column;
-            }
-
-            .column section {
-                margin-bottom: 2rem;
-            }
-
-            .column section:last-child {
-                margin-bottom: 0;
-            }
-        }
-
-        a.course-link {
-            display: block;
-            width: fit-content;
-            margin: auto;
-            margin-bottom: 1.5rem;
-            background-color: var(--accent-color);
-            color: var(--container-bg);
-            padding: 12px 24px;
-            text-decoration: none;
-            border-radius: 5px;
-            font-weight: bold;
-            transition: background-color 0.3s ease;
-        }
-
-        a.course-link:hover {
-            background-color: #12405d;
-            color: var(--container-bg);
-        }
-
-        footer {
-            background-color: var(--header-bg);
-            color: var(--light-text);
-            text-align: center;
-            padding: 20px;
-            margin-top: 2rem;
-        }
-
-        footer a {
-            color: var(--light-text);
-            text-decoration: underline;
-        }
-
-        footer a:hover {
-            color: var(--hover-color);
-        }
-
-        .validators {
-            margin-top: 15px;
-            display: flex;
-            justify-content: center;
-            gap: 10px;
-        }
-    </style>
-
-    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="portfolio.css">
 </head>
 
 <body>
     <header>
         <h1>Travis Alexander</h1>
+        <p class="header-subtitle">Computer Science (Systems &amp; Networks) &bull; UNC Charlotte</p>
     </header>
 
-    <nav>
-        <!--<a href="./">Home</a>-->
-        <a href="https://github.com/talex38">GitHub</a>
-        <a href="https://www.linkedin.com/in/travismalexander/">LinkedIn</a>
-        <!--<a href="https://webpages.charlotte.edu/talexa38/">UNCC Webpage</a>
-        <a href="https://talex38.github.io">GitHub.io</a> -->
+    <nav aria-label="Main Navigation">
+        <a href="index.html" class="active-link">Home</a>
+        <a href="craigslist-case-study.html">Craigslist Case Study</a>
+        <a href="https://github.com/talex38" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/travismalexander/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
     </nav>
 
     <main>
         <section>
-            <h2>Home</h2>
+            <span class="featured-tag">Featured UX &amp; Front-End Case Study</span>
+            <div class="featured-project">
+                <div>
+                    <h2>Craigslist Mobile-First Redesign</h2>
+                    <p>Redesigned Craigslist's dense, link-heavy interface into a responsive, visual marketplace prototype featuring live search autocomplete, multi-image carousels, dark mode, account-gated posting, and accessible inline validation.</p>
+                    <div class="btn-row">
+                        <a href="craigslist-case-study.html" class="btn-primary">Read Case Study</a>
+                        <a href="https://YOUR-LIVE-CRAIGSLIST-URL" class="btn-secondary" target="_blank" rel="noopener noreferrer">Live Prototype &nearr;</a>
+                    </div>
+                </div>
+                <div class="featured-preview">
+                    <img src="images/final-desktop.png" alt="Preview of the redesigned Craigslist search results grid on desktop">
+                </div>
+            </div>
         </section>
 
-        <section>
+        <section class="section-centered">
             <h3>About Me</h3>
-            <p>Hi, I am Travis Alexander. I'm a Computer Science student at UNC Charlotte with a concentration in
-                systems and networks. I am from Indian Trail, North Carolina. I am currently interning at South Piedmont
-                Community College in their IT department. I spend most of my free time gaming on my PC.</p>
+            <p>Hi, I am Travis Alexander. I'm a Computer Science student at UNC Charlotte with a concentration in systems and networks, originally from Indian Trail, North Carolina. I have interned in the IT department at South Piedmont Community College and spend most of my free time gaming on my PC, building hardware, and working on tech projects.</p>
+        </section>
+
+        <section class="section-centered">
+            <h3>Work Experience and Certifications</h3>
+            <ul>
+                    <li>Spent two summers as a South Piedmont Community College IT Intern doing helpdesk the first summer and as a Technical Support Specialist the second summer.</li>
+                    <li>Self taught for hardware maintenance and repair.</li>
+                    <li>Working on getting my CompTIA A+ certification.</li>
+                    
+            </ul>
         </section>
 
         <div class="column">
-            <section>
-                <h3>Interests & Hobbies</h3>
+            <section class="section-centered">
+                <h3>Interests &amp; Hobbies</h3>
                 <ul>
                     <li>Playing Video Games</li>
                     <li>Building PCs</li>
@@ -219,20 +72,22 @@
                 </ul>
             </section>
 
-            <section>
+            <section class="section-centered">
                 <h3>Current PC Setup</h3>
                 <ul>
-                    <li>AMD Ryzen 7 9800x3D</li>
+                    <li>AMD Ryzen 7 9800X3D</li>
                     <li>ASUS ROG STRIX X870-A</li>
-                    <li>ASROCK 9070xt SteelLegend</li>
+                    <li>ASRock RX 9070 XT Steel Legend</li>
                     <li>32GB DDR5 RAM</li>
                 </ul>
             </section>
         </div>
 
-        <section>
-            <h3>Coursework</h3>
-            <a href="itis3135/index.html" class="course-link">ITIS 3135 Front-End Web App Development</a>
+        <section class="section-centered">
+            <h3>ITIS 3135 Coursework</h3>
+            <div class="btn-row centered">
+                <a href="itis3135/index.html" class="course-link">ITIS 3135 Front-End Web App Development</a>
+            </div>
         </section>
     </main>
 
@@ -243,23 +98,6 @@
             <a href="https://talex38.github.io">GitHub.io</a>
         </p>
         <p>Designed by <a href="talexdesigns.org/index.html">Talex Designs</a> &copy; 2026</p>
-
-        <div class="validators">
-            <a href="https://validator.w3.org/check?uri=referer" id="validation_link_html">
-                <img style="border:0;width:88px;height:31px"
-                    src="https://mytienhoang.github.io/itis3135/z_archives/html_validation.png" alt="Valid HTML!">
-            </a>
-            <a href="https://jigsaw.w3.org/css-validator/check/referer" id="validation_link_css">
-                <img style="border:0;width:88px;height:31px" src="https://jigsaw.w3.org/css-validator/images/vcss"
-                    alt="Valid CSS!">
-            </a>
-        </div>
-        <script src="https://divonbriesen.github.io/web123/scripts/standards-check.js" defer></script>
-
-        <script>
-            document.getElementById("validation_link_html").setAttribute("href", "https://validator.w3.org/check?uri=" + location.href);
-            document.getElementById("validation_link_css").setAttribute("href", "https://jigsaw.w3.org/css-validator/validator?uri=" + location.href);
-        </script>
     </footer>
 </body>
 
