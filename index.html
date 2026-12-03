@@ -8,35 +8,57 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
     <link rel="icon" type="image/x-icon" href="itis3135/images/favicon.ico">
     <link rel="icon" type="image/png" sizes="32x32" href="itis3135/images/icon.png">
     <link rel="stylesheet" href="portfolio.css">
 </head>
 
 <body>
-    <header>
-        <h1>Travis Alexander</h1>
-        <p class="header-subtitle">Computer Science (Systems &amp; Networks) &bull; UNC Charlotte</p>
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="site-brand">Travis Alexander</a>
+            <nav class="site-nav" aria-label="Main Navigation">
+                <a href="index.html" class="active-link">Home</a>
+                <a href="craigslist-case-study.html">Craigslist Case Study</a>
+                <a href="#experience">Experience</a>
+                <a href="https://github.com/talex38" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
+                <a href="https://www.linkedin.com/in/travismalexander/" target="_blank" rel="noopener noreferrer">LinkedIn &nearr;</a>
+            </nav>
+        </div>
     </header>
 
-    <nav aria-label="Main Navigation">
-        <a href="index.html" class="active-link">Home</a>
-        <a href="craigslist-case-study.html">Craigslist Case Study</a>
-        <a href="https://github.com/talex38" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://www.linkedin.com/in/travismalexander/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-    </nav>
-
     <main>
-        <section>
-            <span class="featured-tag">Featured UX &amp; Front-End Case Study</span>
+        <!-- HERO -->
+        <section class="card-section home-hero">
+            <span class="section-kicker">Computer Science Senior &bull; UNC Charlotte</span>
+            <h1>Systems, IT Support &amp; Web Development</h1>
+            <p class="hero-lead">I'm Travis Alexander, a Computer Science student concentrating in Systems and Networks. I have two summers of IT internship experience, hands-on hardware repair skills, and coursework in full-stack and front-end web development.</p>
+            <div class="hero-meta">
+                <span>Charlotte, NC Area</span>
+                <span>&bull;</span>
+                <span>B.S. Computer Science (Systems &amp; Networks)</span>
+                <span>&bull;</span>
+                <span>CompTIA A+ In Progress</span>
+            </div>
+            <div class="btn-row">
+                <a href="craigslist-case-study.html" class="btn-primary">Read Craigslist Case Study</a>
+                <a href="https://geeksquad-team2fall2026.github.io/ResponsiveImplementation/" class="btn-ghost-light" target="_blank" rel="noopener noreferrer">View Live Prototype &nearr;</a>
+                <a href="https://www.linkedin.com/in/travismalexander/" class="btn-ghost-light" target="_blank" rel="noopener noreferrer">LinkedIn &nearr;</a>
+            </div>
+        </section>
+
+        <!-- FEATURED CASE STUDY -->
+        <section class="card-section" id="projects">
+            <span class="section-kicker">Featured Case Study</span>
             <div class="featured-project">
                 <div>
                     <h2>Craigslist Mobile-First Redesign</h2>
-                    <p>Redesigned Craigslist's dense, link-heavy interface into a responsive, visual marketplace prototype featuring live search autocomplete, multi-image carousels, dark mode, account-gated posting, and accessible inline validation.</p>
+                    <p>Redesigned Craigslist into a responsive desktop and mobile marketplace prototype shaped by 16 usability tests and three rounds of peer critiques. Includes live search autocomplete, multi-image carousels, dark mode, account management, inline form validation, and 90 seeded Charlotte listings.</p>
+                    <p class="project-stack">HTML &bull; CSS &bull; Vanilla JavaScript &bull; Figma &bull; Usability Testing</p>
                     <div class="btn-row">
                         <a href="craigslist-case-study.html" class="btn-primary">Read Case Study</a>
-                        <a href="https://YOUR-LIVE-CRAIGSLIST-URL" class="btn-secondary" target="_blank" rel="noopener noreferrer">Live Prototype &nearr;</a>
+                        <a href="https://geeksquad-team2fall2026.github.io/ResponsiveImplementation/" class="btn-secondary" target="_blank" rel="noopener noreferrer">Live Prototype &nearr;</a>
                     </div>
                 </div>
                 <div class="featured-preview">
@@ -45,59 +67,107 @@
             </div>
         </section>
 
-        <section class="section-centered">
-            <h3>About Me</h3>
-            <p>Hi, I am Travis Alexander. I'm a Computer Science student at UNC Charlotte with a concentration in systems and networks, originally from Indian Trail, North Carolina. I have interned in the IT department at South Piedmont Community College and spend most of my free time gaming on my PC, building hardware, and working on tech projects.</p>
-        </section>
+        <!-- EXPERIENCE & EDUCATION -->
+        <section class="card-section" id="experience">
+            <h2>Experience, Education &amp; Certifications</h2>
+            <div class="timeline">
+                <article class="timeline-item">
+                    <div class="timeline-header">
+                        <h3>IT Intern (Helpdesk &amp; Technical Support Specialist)</h3>
+                        <span class="timeline-date">Two Summers</span>
+                    </div>
+                    <p class="timeline-org">South Piedmont Community College &bull; IT Department</p>
+                    <ul>
+                        <li>Worked on helpdesk support during my first summer before stepping into a Technical Support Specialist role during my second summer.</li>
+                        <li>Supported Windows endpoints, classroom hardware, and conference room systems using Microsoft Intune, Windows Autopilot, ConnectWise ScreenConnect, and Microsoft Teams Rooms.</li>
+                        <li>Troubleshot software, hardware, and network issues directly with campus staff and faculty.</li>
+                    </ul>
+                </article>
 
-        <section class="section-centered">
-            <h3>Work Experience and Certifications</h3>
-            <ul>
-                    <li>Spent two summers as a South Piedmont Community College IT Intern doing helpdesk the first summer and as a Technical Support Specialist the second summer.</li>
-                    <li>Self taught for hardware maintenance and repair.</li>
-                    <li>Working on getting my CompTIA A+ certification.</li>
-                    
-            </ul>
-        </section>
+                <article class="timeline-item">
+                    <div class="timeline-header">
+                        <h3>B.S. in Computer Science (Systems &amp; Networks)</h3>
+                        <span class="timeline-date">UNC Charlotte</span>
+                    </div>
+                    <p class="timeline-org">University of North Carolina at Charlotte</p>
+                    <p>Coursework covers operating systems, networking, Linux security, database design, information security, human-computer interaction, front-end web application development, and backend API development.</p>
+                </article>
 
-        <div class="column">
-            <section class="section-centered">
-                <h3>Interests &amp; Hobbies</h3>
-                <ul>
-                    <li>Playing Video Games</li>
-                    <li>Building PCs</li>
-                    <li>Anything Tech Related</li>
-                    <li>Spending time with family and friends</li>
-                    <li>Spending time with my dogs</li>
-                </ul>
-            </section>
-
-            <section class="section-centered">
-                <h3>Current PC Setup</h3>
-                <ul>
-                    <li>AMD Ryzen 7 9800X3D</li>
-                    <li>ASUS ROG STRIX X870-A</li>
-                    <li>ASRock RX 9070 XT Steel Legend</li>
-                    <li>32GB DDR5 RAM</li>
-                </ul>
-            </section>
-        </div>
-
-        <section class="section-centered">
-            <h3>ITIS 3135 Coursework</h3>
-            <div class="btn-row centered">
-                <a href="itis3135/index.html" class="course-link">ITIS 3135 Front-End Web App Development</a>
+                <article class="timeline-item">
+                    <div class="timeline-header">
+                        <h3>Certifications &amp; Hardware Repair</h3>
+                        <span class="timeline-date">In Progress</span>
+                    </div>
+                    <p class="timeline-org">CompTIA A+ &bull; Self-Taught Electronics &amp; PC Repair</p>
+                    <p>Currently studying for CompTIA A+ certification alongside self-taught PC building, hardware diagnostics, and component-level electronics repair.</p>
+                </article>
             </div>
         </section>
+
+        <!-- TECHNICAL SKILLS -->
+        <section class="card-section" id="skills">
+            <h2>Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-box">
+                    <h3>IT &amp; Systems</h3>
+                    <ul>
+                        <li>Windows 11 &amp; Linux Administration</li>
+                        <li>Microsoft Intune &amp; Autopilot</li>
+                        <li>ConnectWise ScreenConnect</li>
+                        <li>Networking, DNS &amp; Wireshark</li>
+                        <li>PowerShell &amp; Bash Scripting</li>
+                    </ul>
+                </div>
+                <div class="skill-box">
+                    <h3>Software &amp; Web</h3>
+                    <ul>
+                        <li>HTML5, CSS3 &amp; Responsive Design</li>
+                        <li>JavaScript, Node.js &amp; Express</li>
+                        <li>PostgreSQL, Prisma &amp; SQL</li>
+                        <li>C/C++, Java &amp; Python</li>
+                        <li>Git, GitHub &amp; Figma</li>
+                    </ul>
+                </div>
+                <div class="skill-box">
+                    <h3>Hardware &amp; Diagnostics</h3>
+                    <ul>
+                        <li>Custom Desktop PC Assembly</li>
+                        <li>Hardware Fault Isolation</li>
+                        <li>Soldering &amp; PCB Trace Repair</li>
+                        <li>Keyboard &amp; Console Repair</li>
+                        <li>Component Upgrades &amp; Maintenance</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- COURSEWORK & INTERESTS -->
+        <div class="two-col-grid">
+            <section class="card-section">
+                <h3>ITIS 3135 Coursework</h3>
+                <p>View my earlier front-end web application development assignments, responsive layouts, and JavaScript projects built for ITIS 3135.</p>
+                <div class="btn-row">
+                    <a href="itis3135/index.html" class="btn-secondary">ITIS 3135 Front-End Web App Development</a>
+                </div>
+            </section>
+
+            <section class="card-section">
+                <h3>Hardware &amp; Personal Interests</h3>
+                <p>Outside of school and IT work, I build custom PCs, repair electronics and mechanical keyboards, spend time with family, friends, and my dogs, and game on my custom desktop (Ryzen 7 9800X3D, RX 9070 XT, 32GB DDR5).</p>
+            </section>
+        </div>
     </main>
 
     <footer>
-        <p><em>"Aspiring Networking and IT Professional focusing on Systems and Networks"</em></p>
-        <p>
-            <a href="https://webpages.charlotte.edu/talexa38/">CLT Webpage</a>
-            <a href="https://talex38.github.io">GitHub.io</a>
-        </p>
-        <p>Designed by <a href="talexdesigns.org/index.html">Talex Designs</a> &copy; 2026</p>
+        <div class="footer-inner">
+            <p>&copy; 2026 Travis Alexander &bull; Designed by <a href="talexdesigns.org/index.html">Talex Designs</a></p>
+            <div class="footer-links">
+                <a href="https://github.com/talex38" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/travismalexander/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://webpages.charlotte.edu/talexa38/" target="_blank" rel="noopener noreferrer">CLT Webpage</a>
+                <a href="https://talex38.github.io">GitHub.io</a>
+            </div>
+        </div>
     </footer>
 </body>
 

@@ -6,274 +6,490 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Craigslist Redesign Case Study | Travis Alexander</title>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com"
+    <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap"
+        rel="stylesheet">
     <link rel="icon" type="image/x-icon" href="itis3135/images/favicon.ico">
     <link rel="icon" type="image/png" sizes="32x32" href="itis3135/images/icon.png">
     <link rel="stylesheet" href="portfolio.css">
 </head>
 
 <body>
-    <header>
-        <h1>Travis Alexander</h1>
-        <p class="header-subtitle"> Craigslist Redesign Case Study</p>
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="site-brand">Travis Alexander</a>
+            <nav class="site-nav" aria-label="Main Navigation">
+                <a href="index.html">Home</a>
+                <a href="craigslist-case-study.html" class="active-link">Craigslist Case Study</a>
+                <a href="index.html#experience">Experience</a>
+                <a href="https://github.com/talex38" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
+                <a href="https://www.linkedin.com/in/travismalexander/" target="_blank"
+                    rel="noopener noreferrer">LinkedIn &nearr;</a>
+            </nav>
+        </div>
     </header>
 
-    <nav aria-label="Main Navigation">
-        <a href="index.html">Home</a>
-        <a href="craigslist-case-study.html" class="active-link">Craigslist Case Study</a>
-        <a href="https://github.com/talex38" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://www.linkedin.com/in/travismalexander/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-    </nav>
-
-    <main>
+    <main class="case-main">
         <a href="index.html" class="back-link">&larr; Back to Portfolio Home</a>
 
-        <!-- HERO & METADATA -->
-        <section class="case-hero">
-            <span class="featured-tag"> Craigslist Redesign Case Study</span>
-            <h1>Modernizing Craigslist: From Wireframes to a Live Marketplace Prototype</h1>
-            <p class="case-lead">Over a full semester of iterative design, usability testing, and front-end engineering, Group 2 redesigned Craigslist's text-heavy interface into an accessible, mobile-first marketplace, validating every major design change through 16 usability test sessions and three rounds of peer critiques.</p>
+        <div class="case-layout">
+            <aside class="case-sidebar" aria-label="Case Study Chapters">
+                <p class="sidebar-title">Chapters</p>
+                <ul>
+                    <li><a href="#overview" class="active">Overview</a></li>
+                    <li><a href="#problem">1. The Problem</a></li>
+                    <li><a href="#process">2. Process &amp; Design</a></li>
+                    <li><a href="#testing">3. Testing &amp; Feedback</a></li>
+                    <li><a href="#outcome">4. Final Product</a></li>
+                </ul>
+            </aside>
 
-            <div class="meta-grid">
-                <div class="meta-item">
-                    <span class="meta-label">Role</span>
-                    <span class="meta-value">Mix of Front-End and Back-End Developer</span>
-                </div>
-                <div class="meta-item">
-                    <span class="meta-label">Team</span>
-                    <span class="meta-value">Group 2: Geek Squad (4 Members)</span>
-                </div>
-                <div class="meta-item">
-                    <span class="meta-label">Research</span>
-                    <span class="meta-value">16 Usability Tests &amp; 3 Peer Critiques</span>
-                </div>
-                <div class="meta-item">
-                    <span class="meta-label">Tech Stack</span>
-                    <span class="meta-value">Figma, HTML, CSS, Vanilla JS</span>
-                </div>
-            </div>
+            <div class="case-content">
 
-            <div class="btn-row">
-                <a href="https://geeksquad-team2fall2026.github.io/ResponsiveImplementation/" class="btn-primary" target="_blank" rel="noopener noreferrer">Open Live Prototype &nearr;</a>
-                <a href="https://github.com/GeekSquad-TEAM2FALL2026/ResponsiveImplementation" class="btn-secondary" target="_blank" rel="noopener noreferrer">View Source on GitHub &nearr;</a>
-            </div>
-        </section>
+                <section class="card-section case-hero" id="overview">
+                    <span class="section-kicker">Craigslist Redesign Case Study</span>
+                    <h1>Craigslist Redesign: From Wireframes to a Working Prototype</h1>
+                    <p class="case-lead">For our semester group project, Group 2 redesigned Craigslist to make it easier
+                        to navigate and use on both desktop and mobile. We moved through paper prototypes, Figma
+                        wireframes, high-fidelity prototypes, and a working HTML, CSS, and JavaScript site, using 16
+                        usability tests and three rounds of peer critiques to guide our revisions.</p>
 
-        <!-- 1. DEFINE THE PROBLEM -->
-        <section>
-            <h2>1. The Problem</h2>
-            <p>Craigslist remains a staple for buying, selling, and finding local services, yet its core interface has barely changed since the late 1990s. Many of the people we interviewed during testing, particularly younger adults ages 20-34 who regularly use Facebook Marketplace or eBay, had never used Craigslist at all because its interface felt intimidating and outdated.</p>
-            <ul>
-                <li><strong>Overwhelming text density:</strong> The homepage greets visitors with hundreds of small, tightly packed hyperlinks instead of clear entry points for searching, browsing categories, or posting an item.</li>
-                <li><strong>Poor mobile usability:</strong> Cramped text columns, tiny tap targets, and inconsistent controls make browsing and posting on a phone slow and error-prone.</li>
-                <li><strong>Weak visual hierarchy in search results:</strong> Plain text lists hide photos, prices, and posting dates until a user clicks into each individual listing.</li>
-                <li><strong>Friction in posting and account flows:</strong> Managing listings, uploading multiple images, checking form requirements, and switching between light and dark viewing environments lack the immediate feedback users expect from modern marketplaces.</li>
-            </ul>
-            <p>Our goal was to keep Craigslist's fast, local, ad-free utility while redesigning its navigation, visual hierarchy, mobile layout, and interactive posting workflows from the ground up.</p>
+                    <div class="meta-grid">
+                        <div class="meta-item">
+                            <span class="meta-label">Role</span>
+                            <span class="meta-value">Front-End &amp; Back-End Developer</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label">Team</span>
+                            <span class="meta-value">Group 2: Geek Squad (4 Members)</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label">Testing</span>
+                            <span class="meta-value">16 Usability Tests &amp; 3 Peer Critiques</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label">Tools Used</span>
+                            <span class="meta-value">Figma, HTML, CSS, JavaScript</span>
+                        </div>
+                    </div>
 
-            <figure class="case-figure">
-                <img src="images/original-craigslist.png" alt="Screenshot of the original Craigslist homepage showing dense columns of blue links">
-                <figcaption><strong>Where Craigslist Starts:</strong> Dense link columns and minimal visual hierarchy make scanning categories and taking action difficult-especially for first-time and mobile visitors.</figcaption>
-            </figure>
-        </section>
+                    <div class="btn-row">
+                        <a href="https://geeksquad-team2fall2026.github.io/ResponsiveImplementation/"
+                            class="btn-primary" target="_blank" rel="noopener noreferrer">Open Live Prototype
+                            &nearr;</a>
+                        <a href="https://github.com/GeekSquad-TEAM2FALL2026/ResponsiveImplementation"
+                            class="btn-secondary" target="_blank" rel="noopener noreferrer">View Source on GitHub
+                            &nearr;</a>
+                    </div>
 
-        <!-- 2. PROCESS & DESIGN DECISIONS -->
-        <section>
-            <h2>2. Process &amp; Design Evolution</h2>
-            <p>Working alongside teammates John Burlando, Kacey Stocks, and Jayden Vargas, we progressed deliberately through four stages: <strong>paper prototypes &rarr; low-fidelity Figma wireframes &rarr; interactive high-fidelity Figma prototypes &rarr; a live coded HTML/CSS/JS web application</strong>. Each stage carried forward what worked and corrected breakdowns surfaced in testing.</p>
+                    <nav class="case-toc" aria-label="Case Study Sections">
+                        <a href="#problem">1. The Problem</a>
+                        <a href="#process">2. Process &amp; Design Changes</a>
+                        <a href="#testing">3. Testing &amp; Feedback</a>
+                        <a href="#outcome">4. Final Product</a>
+                    </nav>
+                </section>
 
-            <h3>Stage A: Paper Prototypes to Wireframes</h3>
-            <p>Early paper prototype testing revealed three immediate clarity issues before we even opened Figma: users couldn't tell what the search sort dropdown did, struggled to separate required vs. optional form fields on mobile, and missed the icon-only button for creating a post. For our 10-screen desktop and mobile wireframe set, we addressed each gap directly:</p>
-            <ul>
-                <li><strong>Plaintext action labels:</strong> Replaced ambiguous posting icons with explicit <em>Post | Account</em> links on desktop pages.</li>
-                <li><strong>Structured mobile forms:</strong> Grouped fields cleanly into clearly labeled <em>Required *</em> and <em>Optional</em> cards with inline checkmark/error indicators.</li>
-                <li><strong>Explicit sort controls &amp; dark mode exploration:</strong> Labeled the results sort dropdown (<em>Sort by</em> / <em>Most Recent</em>) and drafted dedicated Light and Dark mode layouts from the start, even keeping a ASCII cow nod on the 404 screen to preserve Craigslist's personality.</li>
-            </ul>
-
-            <div class="figure-grid">
-                <figure class="case-figure">
-                    <img src="images/wireframe-desktop.png" alt="Low-fidelity desktop wireframes showing the search results page and dark mode homepage">
-                    <figcaption><strong>Desktop Wireframes:</strong> Establishing a visual grid with a persistent top search bar, clear <em>Post | Account</em> labels, and a dedicated dark theme.</figcaption>
-                </figure>
-                <figure class="case-figure">
-                    <img src="images/wireframe-mobile.png" alt="Low-fidelity mobile wireframes showing the home screen, search results, and required/optional form sections">
-                    <figcaption><strong>Mobile Wireframes:</strong> Grouping form inputs into Required and Optional sections and testing mobile-first search and category flows.</figcaption>
-                </figure>
-            </div>
-
-            <h3>Stage B: High-Fidelity Figma Prototype</h3>
-            <p>After testing our wireframes, we moved into high-fidelity Figma prototypes for both desktop and mobile. We introduced a clean neutral surface palette accented with Craigslist's signature purple peace-sign icon, replaced placeholder cards with real sample content (such as an $800 Moog Theremin listing with a multi-photo carousel), added a Favorites view on mobile, and built a dedicated Create Listing form with a loading state.</p>
-
-            <div class="btn-row">
-                <a href="https://www.figma.com/proto/Fx82Kwqn4FY8xzjOmnkujD/High-fidelity-UI-prototype?node-id=3-416&t=WulzYpflZsfUaceO-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3-416" class="btn-secondary" target="_blank" rel="noopener noreferrer">Desktop Figma Prototype &nearr;</a>
-                <a href="https://www.figma.com/proto/Fx82Kwqn4FY8xzjOmnkujD/High-fidelity-UI-prototype?node-id=344-811&t=4iJjnCeUvSGgXEeu-1&scaling=min-zoom&content-scaling=fixed&page-id=2%3A1232&starting-point-node-id=344%3A811" class="btn-secondary" target="_blank" rel="noopener noreferrer">Mobile Figma Prototype &nearr;</a>
-            </div>
-
-            <div class="figure-grid">
-                <figure class="case-figure">
-                    <img src="images/hifi-desktop.png" alt="High-fidelity desktop Figma prototype showing centered purple Craigslist logo, search bar, and dark mode switch">
-                    <figcaption><strong>High-Fidelity Desktop:</strong> Centered search-first homepage, prominent purple sun/moon dark mode toggle, and card-based category and results screens.</figcaption>
-                </figure>
-                <figure class="case-figure">
-                    <img src="images/hifi-mobile.png" class="mobile-showcase-img" alt="High-fidelity mobile Figma prototype showing labeled Favs, Post, and Acct header buttons and Moog Theremin listing">
-                    <figcaption><strong>High-Fidelity Mobile:</strong> Adding explicit <em>Favs</em>, <em>Post</em>, and <em>Acct</em> icon labels and placing the Reply button next to the listing price/title.</figcaption>
-                </figure>
-            </div>
-
-            <h3>Stage C: Engineering the Live Prototype</h3>
-            <p>Static Figma frames couldn't let users actually type into forms, upload photos, sort results, or manage accounts. Moving into HTML, CSS, and vanilla JavaScript backed by <code>localStorage</code> let us turn every prototype flow into a working feature:</p>
-            <div class="card-stack">
-                <div class="insight-card">
-                    <h3>Live Search Autocomplete, Category Filtering &amp; Sorting</h3>
-                    <p><strong>Why:</strong> Testers repeatedly tried typing into search bars and clicking sort dropdowns expecting immediate visual feedback. We built a dynamic autocomplete pool pulling from live listing titles, categories, and tags, paired with working price and date sorting.</p>
-                </div>
-                <div class="insight-card">
-                    <h3>Full CRUD Posting, Multi-Image Carousels &amp; Validation</h3>
-                    <p><strong>Why:</strong> In Figma, the Create Listing screen was non-interactive and ended on a mock error screen. In code, authenticated users can upload up to 10 photos with preview removal, get real-time inline validation, edit their listings, and delete posts through a typed <code>DELETE</code> confirmation dialog.</p>
-                </div>
-                <div class="insight-card">
-                    <h3>Realistic Marketplace Scale via Versioned Seed Data</h3>
-                    <p><strong>Why:</strong> Peer testers noted that placeholder posts made filtering feel incomplete. I engineered a standalone, versioned <code>js/seedData.js</code> module that seeds 90 Charlotte-area listings across all 9 categories and 6 demo seller accounts without overwriting user-created posts or exceeding browser storage limits.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- 3. TESTING, FEEDBACK & ITERATIONS -->
-        <section>
-            <h2>3. Usability Testing, Peer Critiques &amp; Iterations</h2>
-            <p>We didn't guess whether our redesign worked, we ran structured think-aloud usability tests at both the wireframe and high-fidelity Figma stages, then refined the coded site through three formal peer critique rounds with other teams.</p>
-
-            <div class="metrics-grid">
-                <div class="metric-card">
-                    <span class="metric-number">16</span>
-                    <span class="metric-label">Think-aloud usability tests across wireframes (9) and hi-fi Figma (7)</span>
-                </div>
-                <div class="metric-card">
-                    <span class="metric-number">28s &rarr; 4s</span>
-                    <span class="metric-label">Dark mode discovery time after enlarging &amp; styling the toggle</span>
-                </div>
-                <div class="metric-card">
-                    <span class="metric-number">3 Rounds</span>
-                    <span class="metric-label">Structured peer critiques on the live coded prototype (Groups 3, 5, 6, 8, 10)</span>
-                </div>
-            </div>
-
-            <h3>Round 1: Wireframe Think-Aloud Testing (9 Participants)</h3>
-            <p>We ran 4 in-class and 5 out-of-class think-aloud sessions (rotating Facilitator, Observer, and Notetaker roles) across five core tasks: toggling dark mode, searching and contacting a seller, selecting a subcategory, sorting on mobile, and submitting a mobile form.</p>
-
-            <blockquote class="quote-callout">
-                "There is nothing to tell me it's the form." &mdash; Wireframe tester clicking randomly across unlabeled top-right mobile icons (56 seconds, failed task for 1 tester)
-                <cite>Observation from Wireframe Testing (Assignment 6)</cite>
-            </blockquote>
-
-            <ul>
-                <li><strong>Dark mode toggle was overlooked:</strong> Several testers took 10-28 seconds to find the toggle, one failed the task entirely, and one mistook the unlabeled icon for a USB port and looked for a settings menu instead. <strong>Fix:</strong> Increased toggle size, contrast, and sun/moon iconography in the high-fidelity build.</li>
-                <li><strong>Unlabeled mobile actions stalled form submission:</strong> Testers hovered and clicked randomly across the top-right wireframe boxes until stumbling onto the form. <strong>Fix:</strong> Added clear icon + text labels (<em>Favs</em>, <em>Post</em>, <em>Acct</em>) and later unified them into a responsive navigation drawer.</li>
-                <li><strong>Subcategory &amp; sort dead ends:</strong> One tester tried clicking unlinked sidebar categories on the search page ("I know I saw them on this page"), while others hesitated over whether sorting lived inside the search bar or dropdown.</li>
-            </ul>
-
-            <figure class="case-figure">
-                <img src="images/usability-testing.jpg" alt="Participant conducting a think-aloud usability test on the prototype while a team member takes notes">
-                <figcaption><strong>Think-Aloud Testing:</strong> Observing real users attempt core tasks without hints revealed navigation blind spots that looked obvious to us as designers.</figcaption>
-            </figure>
-
-            <h3>Round 2: High-Fidelity Prototype Testing (7 Participants)</h3>
-            <p>Testing the high-fidelity Figma prototype with 4 out-of-class participants and 3 in-class peer groups (Teams 3, 6, and 11) confirmed that our visual revisions paid off, while pinpointing the exact limitations we needed to solve in code:</p>
-            <ul>
-                <li><strong>Validated wins:</strong> Every single participant (7/7) switched to dark mode in <strong>2-7 seconds with zero misclicks</strong>, and all 7 located their favorited Moog Theremin on mobile in 2-15 seconds.</li>
-                <li><strong>Static prototype pain points:</strong> Participants clicked into the Create Listing fields expecting to type (taking up to 28 seconds) and were confused when posting led to a mock error screen.</li>
-                <li><strong>Missing sort feedback &amp; sparse data:</strong> On Task 5 (reordering mobile results), multiple testers questioned whether selecting a sort option changed anything because the static Figma list didn't reorder, resulting in 1 failed task and 4 misclicks. Testers also requested more real listings so filtering felt meaningful, and flagged the incomplete mobile hamburger menu.</li>
-            </ul>
-
-            <h3>Round 3: Live Prototype Peer Critiques &amp; Final Code Polish</h3>
-            <p>Once we moved into HTML, CSS, and JavaScript, three formal demo critiques from peer teams (Groups 3, 5, 6, 8, and 10) drove our final wave of UI and engineering improvements:</p>
-
-            <div class="table-scroll">
-                <table class="iteration-table">
-                    <thead>
-                        <tr>
-                            <th>Critique Round &amp; Source</th>
-                            <th>Feedback Received</th>
-                            <th>What We Changed in Code</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td><strong>Critique 1</strong><br>(Groups 3, 5, 10)</td>
-                            <td>Dark mode contrast was too low in header/search areas; search grid images looked too large with overly heavy labels; homepage logo felt oversized on mobile; needed a category hamburger menu.</td>
-                            <td>Tuned CSS custom properties for dark mode contrast, refined card typography in a responsive 2-column mobile grid, applied fluid <code>clamp()</code> logo sizing, and built a slide-out mobile navigation drawer with all categories.</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Critique 2</strong><br>(Assignment 11: Groups 6 &amp; 8)</td>
-                            <td>Inner pages didn't clearly say "Craigslist"; dark mode placeholder text lacked contrast; login and signup looked too similar; account section needed email, confirm password, and saved details.</td>
-                            <td>Added explicit Craigslist brand text to the desktop header, separated Login and Sign Up modes with a 12+ character password strength meter, confirm password, and email, and built a tabbed Account Dashboard (Listings, Favorites, Details, Settings).</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Critique 3</strong><br>(Assignment 13: Group 6)</td>
-                            <td>Reply button needed an <code>&times;</code> indicator to close contact details; creating a post should redirect automatically; needed Change Password; mobile search/categories/header needed consistent spacing and alignment.</td>
-                            <td>Added an <code>&times;</code> badge on open Reply and Saved buttons, implemented automatic category redirect after posting, built Change Password and Forgot Password flows, unified cross-page header alignment (keeping homepage clean without nav shifts), fixed inverted "Newest" sorting, and seeded 90 listings.</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-        </section>
-
-        <!-- 4. FINAL PRODUCT & OUTCOME -->
-        <section>
-            <h2>4. Final Product &amp; Outcome</h2>
-            <p>The live GitHub Pages site brings every lesson from our wireframes, 16 usability tests, and three peer critiques together into a fast, cohesive marketplace that works across desktop and mobile without sacrificing Craigslist's straightforward purpose.</p>
-
-            <div class="comparison-grid">
-                <div class="comparison-box">
-                    <h3>Where It Started</h3>
+                <!-- 1. DEFINE THE PROBLEM -->
+                <section class="card-section" id="problem">
+                    <h2>1. The Problem</h2>
+                    <p>Craigslist is still widely used to buy, sell, and find local services, but its layout has barely
+                        changed since the late 1990s. Most of the people we tested with (ages 20 to 34) regularly used
+                        Facebook Marketplace or eBay, yet had never used Craigslist because the interface felt crowded
+                        and confusing.</p>
                     <ul>
-                        <li>Wall of unformatted text links with no clear visual hierarchy</li>
-                        <li>Unlabeled dark mode and mobile form controls causing 10-56s delays</li>
-                        <li>Static Figma forms and sort dropdowns with no live feedback</li>
-                        <li>Sparse placeholder listings and inconsistent mobile/desktop headers</li>
+                        <li>The homepage is packed with hundreds of small text links, which makes it hard to scan
+                            categories or tell where to start.</li>
+                        <li>On phones, small links and cramped columns make browsing and creating a listing difficult to
+                            use.</li>
+                        <li>Search results rely mostly on plain text instead of clear photos, prices, and posting dates,
+                            so users have to click into posts just to see what is being sold.</li>
+                        <li>Common features like creating a post, editing a listing, switching to dark mode, and viewing
+                            account details lack clear labels and feedback.</li>
                     </ul>
-                </div>
-                <div class="comparison-box">
-                    <h3>Where It Landed</h3>
+                    <p>Our goal was to keep Craigslist simple and focused on local listings while improving navigation,
+                        mobile layout, search filtering, and the posting workflow.</p>
+
+                    <figure class="case-figure">
+                        <img src="images/original-craigslist.png"
+                            alt="Screenshot of the original Craigslist homepage showing dense columns of blue links">
+                        <figcaption><strong>Original Craigslist Homepage:</strong> Long columns of small links with very
+                            little spacing make it hard to scan categories or find main actions quickly, especially for
+                            first-time or mobile users.</figcaption>
+                    </figure>
+                </section>
+
+                <!-- 2. PROCESS & DESIGN DECISIONS -->
+                <section class="card-section" id="process">
+                    <h2>2. Process &amp; Design Changes</h2>
+                    <p>Working with teammates John Burlando, Kacey Stocks, and Jayden Vargas, we built the redesign
+                        across four stages: paper prototypes, low-fidelity Figma wireframes, high-fidelity Figma
+                        prototypes, and a live HTML, CSS, and JavaScript web app. Each stage carried over what worked
+                        and fixed the issues that came up during testing.</p>
+
+                    <h3>Stage 1: Paper Prototypes to Wireframes</h3>
+                    <p>Our wireframe designs addressed several issues that testers identified with our paper prototypes.
+                        Testers had trouble understanding what the sort dropdown did, could not easily tell required
+                        fields apart from optional ones on the mobile form, and missed the icon-only posting button. In
+                        our 10-screen desktop and mobile wireframe set, we made three main changes:</p>
                     <ul>
-                        <li>Clean search-first homepage with direct category access and instant dark mode</li>
-                        <li>90+ populated Charlotte listings across 9 categories with live autocomplete &amp; working sort</li>
-                        <li>Full create, multi-image carousel, edit, delete confirmation, and tabbed Account Dashboard</li>
-                        <li>Aligned cross-page desktop header and responsive 2-column mobile layout with slide-out drawer</li>
+                        <li>Replaced icon-only posting buttons on the search results and listing pages with plain text
+                            links (<em>Post | Account</em>) to remove ambiguity.</li>
+                        <li>Separated the mobile form page into clearly labeled <em>Required *</em> and
+                            <em>Optional</em> sections with checkmark and error indicators.
+                        </li>
+                        <li>Added clearer text to the sort dropdown menu (<em>Sort by</em> and <em>Most Recent</em>) and
+                            drafted both light and dark mode layouts, including an ASCII cow on the 404 screen to keep
+                            some of Craigslist's original style.</li>
                     </ul>
-                </div>
-            </div>
 
-            <div class="figure-grid">
-                <figure class="case-figure">
-                    <img src="images/final-desktop.png" alt="Final redesigned Craigslist desktop view showing clean header, dark/light toggle, and populated listing grid">
-                    <figcaption><strong>Final Desktop Experience:</strong> Consistent header alignment across pages, clear pricing hierarchy, instant category/search filtering, and 90+ realistic listings.</figcaption>
-                </figure>
-                <figure class="case-figure">
-                    <img src="images/final-mobile.png" class="mobile-showcase-img" alt="Final redesigned Craigslist mobile view showing responsive two-column grid and mobile navigation">
-                    <figcaption><strong>Final Mobile Experience:</strong> Comfortable padding, 2-column image cards, working sort dropdown, and a full-height slide-out navigation drawer.</figcaption>
-                </figure>
-            </div>
+                    <div class="figure-grid">
+                        <figure class="case-figure">
+                            <img src="images/wireframe-desktop.png"
+                                alt="Low-fidelity desktop wireframes showing the search results page and dark mode homepage">
+                            <figcaption><strong>Desktop Wireframes:</strong> A visual grid layout with a top search bar,
+                                plain text Post and Account links, and a dark mode view.</figcaption>
+                        </figure>
+                        <figure class="case-figure">
+                            <img src="images/wireframe-mobile.png"
+                                alt="Low-fidelity mobile wireframes showing the home screen, search results, and required and optional form sections">
+                            <figcaption><strong>Mobile Wireframes:</strong> Mobile search results with a sort dropdown
+                                and a form layout divided into required and optional fields.</figcaption>
+                        </figure>
+                    </div>
 
-            <p><strong>Key Takeaway:</strong> The biggest jump in usability didn't come from our first visual redesign, it came from watching people hesitate during think-aloud testing and addressing concrete peer critiques. Seeing dark mode discovery drop from up to 28 seconds down to 2-7 seconds, and fixing subtle real-world bugs like inverted "Newest" sorting and header layout shifts, reinforced why testing early and iterating in code matters just as much as the initial design.</p>
+                    <h3>Stage 2: High-Fidelity Figma Prototype</h3>
+                    <p>After testing the wireframes, we moved into high-fidelity Figma prototypes for desktop and
+                        mobile. We kept dark mode accessible, gave users two ways to find items (searching directly or
+                        picking a category), added real sample content like an $800 Moog Theremin listing with an image
+                        carousel, and built a mobile Favorites view. We also added a Create Listing screen with a
+                        loading state and error message so we could test the full posting flow.</p>
 
-            <div class="btn-row centered">
-                <a href="https://geeksquad-team2fall2026.github.io/ResponsiveImplementation/" class="btn-primary" target="_blank" rel="noopener noreferrer">Explore the Live Prototype &nearr;</a>
-                <a href="index.html" class="btn-secondary">Return to Portfolio Home</a>
+                    <div class="btn-row">
+                        <a href="https://www.figma.com/proto/Fx82Kwqn4FY8xzjOmnkujD/High-fidelity-UI-prototype?node-id=3-416&t=WulzYpflZsfUaceO-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3-416"
+                            class="btn-secondary" target="_blank" rel="noopener noreferrer">Desktop Figma Prototype
+                            &nearr;</a>
+                        <a href="https://www.figma.com/proto/Fx82Kwqn4FY8xzjOmnkujD/High-fidelity-UI-prototype?node-id=344-811&t=4iJjnCeUvSGgXEeu-1&scaling=min-zoom&content-scaling=fixed&page-id=2%3A1232&starting-point-node-id=344%3A811"
+                            class="btn-secondary" target="_blank" rel="noopener noreferrer">Mobile Figma Prototype
+                            &nearr;</a>
+                    </div>
+
+                    <div class="figure-grid">
+                        <figure class="case-figure">
+                            <img src="images/hifi-desktop.png"
+                                alt="High-fidelity desktop Figma prototype showing centered purple Craigslist logo, search bar, and dark mode switch">
+                            <figcaption><strong>High-Fidelity Desktop:</strong> Centered homepage with the purple
+                                peace-sign logo, search bar, category and posting buttons, and a larger dark mode
+                                switch.</figcaption>
+                        </figure>
+                        <figure class="case-figure">
+                            <img src="images/hifi-mobile.png" class="mobile-showcase-img"
+                                alt="High-fidelity mobile Figma prototype showing labeled Favs, Post, and Acct header buttons and Moog Theremin listing">
+                            <figcaption><strong>High-Fidelity Mobile:</strong> Labeled <em>Favs</em>, <em>Post</em>, and
+                                <em>Acct</em> buttons in the header, plus the Reply button placed near the top of the
+                                listing page.
+                            </figcaption>
+                        </figure>
+                    </div>
+
+                    <h3>Stage 3: Building the Coded Prototype</h3>
+                    <p>Testing in Figma showed that static screens could only go so far. Users wanted to type into
+                        forms, upload images, and see search results actually reorder. Moving into HTML, CSS, and
+                        JavaScript with <code>localStorage</code> allowed us to make those features work:</p>
+                    <div class="card-stack">
+                        <div class="insight-card">
+                            <h3>Working Search Autocomplete, Categories, and Sorting</h3>
+                            <p>Because testers kept trying to type into the search bar and test the sort dropdown in
+                                Figma, we built live autocomplete pulled from listing titles, categories, and tags,
+                                along with category filtering and working price and date sorting.</p>
+                        </div>
+                        <div class="insight-card">
+                            <h3>Interactive Listing Forms, Image Carousels, and Accounts</h3>
+                            <p>In Figma, the Create Listing text fields were non-functional and led to an error screen.
+                                In the coded site, logged-in users can fill out validated forms, upload up to 10 photos
+                                with preview removal, edit their posts, and delete listings through a confirmation
+                                dialog requiring them to type <code>DELETE</code>.</p>
+                        </div>
+                        <div class="insight-card">
+                            <h3>Populating All Nine Categories with Seed Data</h3>
+                            <p>Early versions only had a few placeholder cards, which made filtering feel incomplete. I
+                                wrote a separate <code>js/seedData.js</code> file that loads 90 Charlotte-area listings
+                                across all 9 categories and 6 demo seller accounts into <code>localStorage</code>
+                                without overwriting user-created posts or running into browser storage limits.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 3. TESTING, FEEDBACK & ITERATIONS -->
+                <section class="card-section" id="testing">
+                    <h2>3. Testing, Peer Critiques &amp; Revisions</h2>
+                    <p>We ran think-aloud usability tests on both the wireframes and the high-fidelity Figma prototypes,
+                        and then refined the coded site based on three rounds of peer critiques in class.</p>
+
+                    <div class="metrics-grid">
+                        <div class="metric-card">
+                            <span class="metric-number">16</span>
+                            <span class="metric-label">Think-aloud usability tests across wireframes (9) and Figma
+                                prototypes (7)</span>
+                        </div>
+                        <div class="metric-card">
+                            <span class="metric-number">28s &rarr; 4s</span>
+                            <span class="metric-label">Drop in dark mode discovery time after enlarging and styling the
+                                toggle</span>
+                        </div>
+                        <div class="metric-card">
+                            <span class="metric-number">3 Rounds</span>
+                            <span class="metric-label">Peer critiques on the live coded site from Groups 3, 5, 6, 8, and
+                                10</span>
+                        </div>
+                    </div>
+
+                    <h3>Round 1: Wireframe Testing (9 Participants)</h3>
+                    <p>We ran 4 in-class tests and 5 out-of-class tests while rotating Facilitator, Observer, and
+                        Notetaker roles. Each participant completed five tasks using a think-aloud script: switching to
+                        dark mode on desktop, searching for an item and contacting the poster, selecting a subcategory
+                        from the homepage, changing the sort order on mobile, and submitting a form on mobile.</p>
+
+                    <blockquote class="quote-callout">
+                        "There is nothing to tell me it's the form." (Said by a tester clicking randomly across the
+                        unlabeled top-right mobile buttons, where one participant spent 56 seconds and could not finish
+                        the task.)
+                        <cite>Wireframe Testing Notes (Assignment 6)</cite>
+                    </blockquote>
+
+                    <ul>
+                        <li><strong>Dark mode button was hard to find:</strong> Several testers took 10 to 28 seconds to
+                            locate the switch, one could not find it at all, and another mistook the icon for a USB port
+                            and looked for a settings menu instead. We made the toggle larger, improved its contrast,
+                            and added clear sun and moon icons.</li>
+                        <li><strong>Unlabeled mobile buttons caused random clicking:</strong> Testers hovered and
+                            clicked around the top-right wireframe boxes trying to find the form page. We added icon and
+                            text labels (<em>Favs</em>, <em>Post</em>, <em>Acct</em>) in the Figma build and later
+                            organized navigation into a mobile menu drawer.</li>
+                        <li><strong>Subcategory and sorting confusion:</strong> One participant hit a dead end trying to
+                            click unlinked sidebar categories on the search results page ("I know I saw them on this
+                            page"), and multiple testers were unsure whether to sort results from the search bar or the
+                            dropdown.</li>
+                    </ul>
+
+                    <figure class="case-figure">
+                        <img src="images/usability-testing.jpg"
+                            alt="Participant conducting a think-aloud usability test on the prototype while a team member takes notes">
+                        <figcaption><strong>Think-Aloud Testing:</strong> Watching participants work through tasks
+                            without hints showed where unlabeled controls and missing links caused hesitation.
+                        </figcaption>
+                    </figure>
+
+                    <h3>Round 2: High-Fidelity Figma Testing (7 Participants)</h3>
+                    <p>Next, we tested the high-fidelity Figma prototype with 4 out-of-class participants and 3 in-class
+                        peer groups (Teams 3, 6, and 11). This round confirmed that our earlier fixes worked while
+                        pointing out what needed to be solved in code:</p>
+                    <ul>
+                        <li><strong>Faster dark mode and favorites:</strong> All 7 participants switched to dark mode in
+                            2 to 7 seconds with zero misclicks, and all 7 found their favorited Moog Theremin listing on
+                            mobile in 2 to 15 seconds.</li>
+                        <li><strong>Non-interactive form fields:</strong> Participants clicked into the Create Listing
+                            boxes expecting to type (taking up to 28 seconds) and were confused when posting led to a
+                            mock error page.</li>
+                        <li><strong>No visible feedback on mobile sorting:</strong> On the mobile sorting task, several
+                            users asked for the task to be repeated or questioned whether clicking the dropdown actually
+                            changed anything because the static list did not reorder, resulting in 1 failed task and 4
+                            misclicks. Testers also asked for more sample listings to filter through and noted that the
+                            mobile hamburger menu was missing options.</li>
+                    </ul>
+
+                    <h3>Round 3: Live Site Peer Critiques</h3>
+                    <p>Once we moved into HTML, CSS, and JavaScript, three peer critique sessions with other groups
+                        (Groups 3, 5, 6, 8, and 10) drove our final updates:</p>
+
+                    <div class="table-scroll">
+                        <table class="iteration-table">
+                            <thead>
+                                <tr>
+                                    <th>Critique Round</th>
+                                    <th>Feedback Received</th>
+                                    <th>Changes Made in Code</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Critique 1</strong><br>(Groups 3, 5, 10)</td>
+                                    <td>Dark mode contrast was too low in some sections; search result images looked too
+                                        large with overly bold labels; the homepage logo felt too big on mobile; needed
+                                        a hamburger menu for categories.</td>
+                                    <td>Adjusted dark mode CSS variables for better readability, switched mobile search
+                                        results to a cleaner 2-column grid with lighter labels, used
+                                        <code>clamp()</code> sizing on the homepage logo, and built a slide-out mobile
+                                        menu with all categories.
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Critique 2</strong><br>(Assignment 11: Groups 6 &amp; 8)</td>
+                                    <td>Inner pages did not say "Craigslist" anywhere; dark mode placeholder text was
+                                        hard to read; login and signup looked too similar; accounts needed email,
+                                        confirm password, and an account details view.</td>
+                                    <td>Added the Craigslist name to the desktop header, split Login and Sign Up into
+                                        distinct views with email, confirm password, and a 12-character password
+                                        strength meter, and added a tabbed Account page (My Listings, Favorites, Account
+                                        Details, Settings).</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Critique 3</strong><br>(Assignment 13: Group 6)</td>
+                                    <td>Reply button needed an <code>&times;</code> to close contact details; creating a
+                                        post needed a redirect; needed a Change Password option; mobile padding, header
+                                        alignment, and dropdown consistency needed work.</td>
+                                    <td>Added an <code>&times;</code> badge to open Reply and Saved buttons, added
+                                        automatic redirect to the post's category after submitting, built Change
+                                        Password and Forgot Password flows, lined up the desktop header across all
+                                        pages, fixed the inverted "Newest" sort order, and added 90 seeded listings.
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <!-- 4. FINAL PRODUCT & OUTCOME -->
+                <section class="card-section" id="outcome">
+                    <h2>4. Final Product &amp; Outcome</h2>
+                    <p>The finished GitHub Pages site combines all of the changes from our wireframes, 16 usability
+                        tests, and three critique rounds into a working desktop and mobile marketplace.</p>
+
+                    <div class="comparison-grid">
+                        <div class="comparison-box before-box">
+                            <h3>Where We Started</h3>
+                            <ul>
+                                <li>Crowded homepage of small text links with no clear starting point</li>
+                                <li>Unlabeled dark mode and mobile buttons causing 10 to 56 second delays</li>
+                                <li>Static Figma forms and sort menus that gave no visual feedback</li>
+                                <li>Only a few placeholder posts and uneven header spacing across pages</li>
+                            </ul>
+                        </div>
+                        <div class="comparison-box after-box">
+                            <h3>Final Result</h3>
+                            <ul>
+                                <li>Clean homepage with a centered search bar, category links, and easy-to-find dark
+                                    mode</li>
+                                <li>90+ populated Charlotte listings across 9 categories with live autocomplete and
+                                    working sort options</li>
+                                <li>Working post creation, multi-image carousels, edit and delete confirmation, and a
+                                    tabbed Account page</li>
+                                <li>Consistent header alignment on desktop and a responsive 2-column grid with a
+                                    slide-out menu on mobile</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="figure-grid">
+                        <figure class="case-figure">
+                            <img src="images/final-desktop.png"
+                                alt="Final redesigned Craigslist desktop view showing clean header, dark and light toggle, and populated listing grid">
+                            <figcaption><strong>Final Desktop View:</strong> Aligned header navigation across pages,
+                                clear pricing and dates on each card, and working search and category filtering.
+                            </figcaption>
+                        </figure>
+                        <figure class="case-figure">
+                            <img src="images/final-mobile.png" class="mobile-showcase-img"
+                                alt="Final redesigned Craigslist mobile view showing responsive two-column grid and mobile navigation">
+                            <figcaption><strong>Final Mobile View:</strong> Balanced padding, a 2-column card grid, a
+                                working sort dropdown, and a slide-out navigation menu.</figcaption>
+                        </figure>
+                    </div>
+
+                    <p>Going through multiple rounds of testing showed how differently people expect a site to work
+                        compared to what we assumed when designing it. Watching testers spend 10 to 28 seconds looking
+                        for an unlabeled dark mode switch, and then seeing that drop to 2 to 7 seconds after we updated
+                        it, showed how much clear labeling and contrast matter. Building the final version in code also
+                        let us fix real issues that only showed up once everything was interactive, like the inverted
+                        newest-first sort order and header shifting between pages.</p>
+
+                    <div class="btn-row centered">
+                        <a href="https://geeksquad-team2fall2026.github.io/ResponsiveImplementation/"
+                            class="btn-primary" target="_blank" rel="noopener noreferrer">Explore the Live Prototype
+                            &nearr;</a>
+                        <a href="index.html" class="btn-secondary">Return to Portfolio Home</a>
+                    </div>
+                </section>
             </div>
-        </section>
+        </div>
     </main>
 
     <footer>
-        <p><em>"Aspiring Networking and IT Professional focusing on Systems and Networks"</em></p>
-        <p>
-            <a href="https://webpages.charlotte.edu/talexa38/">CLT Webpage</a>
-            <a href="https://talex38.github.io">GitHub.io</a>
-        </p>
-        <p>Designed by <a href="talexdesigns.org/index.html">Talex Designs</a> &copy; 2026</p>
+        <div class="footer-inner">
+            <p>&copy; 2026 Travis Alexander &bull; Designed by <a href="talexdesigns.org/index.html">Talex Designs</a>
+            </p>
+            <div class="footer-links">
+                <a href="https://github.com/talex38" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/travismalexander/" target="_blank"
+                    rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://webpages.charlotte.edu/talexa38/" target="_blank" rel="noopener noreferrer">CLT
+                    Webpage</a>
+                <a href="https://talex38.github.io">GitHub.io</a>
+            </div>
+        </div>
     </footer>
+
+    <script>
+    (function () {
+        const chapterLinks = document.querySelectorAll('.case-sidebar a');
+        const sections = Array.from(chapterLinks)
+            .map(link => document.querySelector(link.getAttribute('href')))
+            .filter(Boolean);
+
+        if (!chapterLinks.length || !sections.length) return;
+
+        let isClickScrolling = false;
+        let clickTimer;
+
+        function setActiveChapter(id) {
+            chapterLinks.forEach(link => {
+                const isMatch = link.getAttribute('href') === '#' + id;
+                link.classList.toggle('active', isMatch);
+                if (isMatch) {
+                    link.setAttribute('aria-current', 'location');
+                } else {
+                    link.removeAttribute('aria-current');
+                }
+            });
+        }
+
+        chapterLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                const targetId = link.getAttribute('href').slice(1);
+                setActiveChapter(targetId);
+                isClickScrolling = true;
+                clearTimeout(clickTimer);
+                clickTimer = setTimeout(() => {
+                    isClickScrolling = false;
+                }, 700);
+            });
+        });
+
+        function updateOnScroll() {
+            if (isClickScrolling) return;
+
+            if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 40) {
+                setActiveChapter(sections[sections.length - 1].id);
+                return;
+            }
+
+            let currentId = sections[0].id;
+            sections.forEach(section => {
+                if (section.getBoundingClientRect().top <= 140) {
+                    currentId = section.id;
+                }
+            });
+
+            setActiveChapter(currentId);
+        }
+
+        window.addEventListener('scroll', updateOnScroll, { passive: true });
+        updateOnScroll();
+    })();
+</script>
+
 </body>
 
 </html>
